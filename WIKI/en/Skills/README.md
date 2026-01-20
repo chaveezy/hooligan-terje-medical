@@ -2,7 +2,7 @@
 
 A mod for skills and perks for DayZ.
 
-![image](/Wiki/logos/TerjeSkills.jpg)
+![image](https://raw.githubusercontent.com/chaveezy/hooligan-terje-medical/master/WIKI/logos/TerjeSkills.jpg)
 
 
 ## DESCRIPTION
