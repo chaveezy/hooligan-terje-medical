@@ -14,38 +14,38 @@ This mod introduces a deeper and more realistic health system to the game, enhan
 Mechanics included in the mod:
 
 1. **PROPHYLAXIS AND TREATMENT**
-   + [Medicines](https://github.com/TerjeBruoygard/TerjeMods/tree/master/Wiki/en/Medicine#-medicines)
-   + [Vaccines](https://github.com/TerjeBruoygard/TerjeMods/tree/master/Wiki/en/Medicine#-vaccines)
-   + [Disinfection](https://github.com/TerjeBruoygard/TerjeMods/tree/master/Wiki/en/Medicine#-disinfection)
+   + [Medicines](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine#-medicines)
+   + [Vaccines](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine#-vaccines)
+   + [Disinfection](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine#-disinfection)
      
 2. **PHYSICAL CONDITION**
-   + [Hematomas](https://github.com/TerjeBruoygard/TerjeMods/tree/master/Wiki/en/Medicine#-hematomas)
-   + [Gunshot Wounds](https://github.com/TerjeBruoygard/TerjeMods/edit/master/Wiki/en/Medicine/README.md#-----internal-organ-gunshot-and-stab-wounds)
-   + [Stab Wounds](https://github.com/TerjeBruoygard/TerjeMods/edit/master/Wiki/en/Medicine/README.md#-----internal-organ-gunshot-and-stab-wounds)
-   + [Internal Organ Wound](https://github.com/TerjeBruoygard/TerjeMods/edit/master/Wiki/en/Medicine/README.md#-----internal-organ-gunshot-and-stab-wounds)
-   + [Surgical Sutures](https://github.com/TerjeBruoygard/TerjeMods/tree/master/Wiki/en/Medicine#-surgical-sutures)
-   + [Concussion](https://github.com/TerjeBruoygard/TerjeMods/tree/master/Wiki/en/Medicine#-concussion)
-   + [Hemostasis](https://github.com/TerjeBruoygard/TerjeMods/tree/master/Wiki/en/Medicine#-hemostasis)
-   + [Hematopoiesis](https://github.com/TerjeBruoygard/TerjeMods/tree/master/Wiki/en/Medicine#-hematopoiesis-blood-regeneration)
+   + [Hematomas](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine#-hematomas)
+   + [Gunshot Wounds](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine/README.md#-----internal-organ-gunshot-and-stab-wounds)
+   + [Stab Wounds](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine/README.md#-----internal-organ-gunshot-and-stab-wounds)
+   + [Internal Organ Wound](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine/README.md#-----internal-organ-gunshot-and-stab-wounds)
+   + [Surgical Sutures](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine#-surgical-sutures)
+   + [Concussion](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine#-concussion)
+   + [Hemostasis](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine#-hemostasis)
+   + [Hematopoiesis](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine#-hematopoiesis-blood-regeneration)
 
 3. **INFECTIONS AND DISEASES**
-   + [Cold](https://github.com/TerjeBruoygard/TerjeMods/tree/master/Wiki/en/Medicine#-cold--pneumonia)
-   + [Food Poisoning](https://github.com/TerjeBruoygard/TerjeMods/tree/master/Wiki/en/Medicine#-food-poisoning)
-   + [Chemical Poisoning](https://github.com/TerjeBruoygard/TerjeMods/tree/master/Wiki/en/Medicine#-chemical-poisoning)
-   + [Zombie Virus](https://github.com/TerjeBruoygard/TerjeMods/tree/master/Wiki/en/Medicine#-zombie-virus)
-   + [Sepsis](https://github.com/TerjeBruoygard/TerjeMods/tree/master/Wiki/en/Medicine#-sepsis)
-   + [Rabies](https://github.com/TerjeBruoygard/TerjeMods/tree/master/Wiki/en/Medicine#-rabies)
+   + [Cold](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine#-cold--pneumonia)
+   + [Food Poisoning](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine#-food-poisoning)
+   + [Chemical Poisoning](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine#-chemical-poisoning)
+   + [Zombie Virus](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine#-zombie-virus)
+   + [Sepsis](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine#-sepsis)
+   + [Rabies](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine#-rabies)
 
 4. **SYMPTOMS**
-   + [Pain](https://github.com/TerjeBruoygard/TerjeMods/tree/master/Wiki/en/Medicine#-pain)
-   + [Overdose](https://github.com/TerjeBruoygard/TerjeMods/tree/master/Wiki/en/Medicine#-overdose)
+   + [Pain](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine#-pain)
+   + [Overdose](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine#-overdose)
 
 5. **EMOTIONAL STATES**
-   + [Sleep](https://github.com/TerjeBruoygard/TerjeMods/tree/master/Wiki/en/Medicine#-sleep)
-   + [Mental Health](https://github.com/TerjeBruoygard/TerjeMods/tree/master/Wiki/en/Medicine#-mental-health)
+   + [Sleep](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine#-sleep)
+   + [Mental Health](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine#-mental-health)
 
 6. **ZONES**
-   + [Psionic Zones](https://github.com/TerjeBruoygard/TerjeMods/edit/master/Wiki/en/Medicine/README.md#-psionic-zone)
+   + [Psionic Zones](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Radiation#%EF%B8%8F-radiation-zones)
 
 # PROPHYLAXIS AND TREATMENT
 
@@ -419,7 +419,7 @@ When in the Psionic Zone, the character begins to lose mental health, resulting 
 When the mental state reaches zero, the character may kill him/herself or commit other unpredictable actions that can lead to death.
 
 ## 🛡️ Psionic Protection
-To safely visit Psionic zones, you must use [antidepressants](https://github.com/TerjeBruoygard/TerjeMods/tree/master/Wiki/en/Medicine#-mental-state) to stabilize your mental state.
+To safely visit Psionic zones, you must use [antidepressants](https://github.com/chaveezy/hooligan-terje-medical/tree/master/WIKI/en/Medicine#-mental-state) to stabilize your mental state.
 You can also use **PSI Helm** - **TerjeHeadgearPsiHelm** for protection. The standard protection is 95%.
 
 ## 🛡️ Protection by SteamID
